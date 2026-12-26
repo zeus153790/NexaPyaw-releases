@@ -10,8 +10,20 @@ Hold a hotkey, speak Burmese, English, or both mixed together — NexaPyaw types
 
 👉 **[Latest release](https://github.com/zeus153790/NexaPyaw-releases/releases/latest)**
 
-Download `NexaPyaw-macOS.zip`, unzip, move **NexaPyaw.app** to Applications,
-then **right-click → Open** the first time (not notarized yet — this is expected).
+Download `NexaPyaw-macOS.zip`, unzip, move **NexaPyaw.app** to Applications, then open it.
+
+📖 **မြန်မာလို အဆင့်ဆင့် install guide: [INSTALL-GUIDE.md](INSTALL-GUIDE.md)** — ပထမဆုံးဖွင့်ရင် Gatekeeper / Override permission အဆင့်တွေ ပါပါတယ်၊ မဖြစ်မနေ ဖတ်ပါ။
+
+### ⚠️ ပထမဆုံးဖွင့်ရင် "unknown developer" လို့ ပိတ်ထားရင်
+
+NexaPyaw က friends beta ဖြစ်ပြီး Apple notarization မလုပ်ရသေးလို့ macOS က ပထမအကြိမ်မှာ တန်းဖွင့်ခွင့် မပေးနိုင်ပါဘူး။ ဒါ ပုံမှန်ပါ:
+
+1. Warning box မှာ **Done / OK** နှိပ်ပါ (**Move to Trash မနှိပ်ပါနဲ့**)။
+2. **System Settings → Privacy & Security** → အောက်ဘက် **Security** အပိုင်းမှာ **Open Anyway** နှိပ်ပါ။
+3. Mac login **password** တောင်းရင် ထည့်ပါ (ကိုယ့် Mac ထဲကိုပဲ ထည့်တာပါ — ဘယ်သူ့ကိုမှ မမျှပါနဲ့)။
+4. Confirm box မှာ **Open** နှိပ်ပါ။ App က menu bar မှာ mic icon အဖြစ် ပွင့်လာပါမယ်။
+
+> တချို့ Mac မှာ **right-click → Open → Open** နဲ့လည်း ရပါတယ်။ မရရင် အပေါ်က **Open Anyway** နည်းကို သုံးပါ။ **Open Anyway** ကို ဒီ official release က download လုပ်ထားတဲ့ NexaPyaw အတွက်ပဲ နှိပ်ပါ။
 
 ## Requirements
 
@@ -25,8 +37,13 @@ then **right-click → Open** the first time (not notarized yet — this is expe
 
 1. Launch NexaPyaw — it lives in the menu bar (mic icon), not the Dock.
 2. Grant **Microphone** permission, and **System & App Protection Override**
-   (System Settings → Privacy & Security) so it can paste into other apps.
-   On macOS 27 this permission replaces the old "Accessibility" listing for apps like this.
+   so it can paste into other apps — this one is required for full dictation:
+   **System Settings → Privacy & Security → System & App Protection Override**
+   → **+** → add **Applications → NexaPyaw.app** (if not listed) →
+   choose **Override System Protections** → **OK / Allow** on every confirm box
+   (enter your Mac password if asked) → quit and reopen NexaPyaw.
+   On macOS 27 this permission replaces the old "Accessibility" listing for apps
+   like this; on older macOS it may be under **Privacy & Security → Accessibility**.
 3. Menu bar icon → **Settings…** → paste your Gemini API key → Save → **Test connection**.
 4. **Hold ⌘ + Ctrl**, speak, release — text appears at your cursor.
    Double-tap the hotkey for hands-free long dictation. Esc cancels.

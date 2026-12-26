@@ -12,9 +12,27 @@ Hotkey ဖိထားပြီး ပြော၊ လွှတ်လိုက�
 1. ဒီ link ကနေ နောက်ဆုံး version download လုပ်ပါ:
    **https://github.com/zeus153790/NexaPyaw-releases/releases**
 2. `NexaPyaw-macOS.zip` ကို unzip လုပ်ပြီး **NexaPyaw.app** ကို **Applications** folder ထဲ ရွှေ့ပါ။
-3. ပထမဆုံးအကြိမ် ဖွင့်တဲ့အခါ double-click မလုပ်ပါနဲ့ — **right-click → Open** လုပ်ပြီး **Open** ကို နှိပ်ပါ။
-   (Apple notarization မလုပ်ရသေးလို့ "unidentified developer" warning တက်နိုင်ပါတယ် — ဒါ ပုံမှန်ပါ။)
+3. **NexaPyaw.app** ကို ဖွင့်ပါ။
 4. App က menu bar (screen အပေါ်ဘက်) မှာ mic icon လေးအဖြစ် ပေါ်လာပါမယ်။ Dock မှာ မပေါ်ပါဘူး။
+
+### ⚠️ "Unknown developer" / app ဖွင့်မရဘူး ဆိုရင် (Gatekeeper)
+
+NexaPyaw က friends beta ဖြစ်ပြီး Apple notarization မလုပ်ရသေးလို့ ပထမဆုံးအကြိမ်မှာ macOS က **unknown / unidentified developer** ဆိုပြီး app ကို တန်းဖွင့်ခွင့် မပေးနိုင်ပါဘူး။ ဒါက ပုံမှန်ပါ — အောက်ကအတိုင်း **Open Anyway** နှိပ်ပေးရပါမယ်:
+
+1. Warning box ပေါ်လာရင် **Done** (သို့ **OK**) နှိပ်ပြီး ပိတ်လိုက်ပါ။ **Move to Trash မနှိပ်ပါနဲ့။**
+2. **System Settings → Privacy & Security** ကို ဖွင့်ပါ။
+3. အောက်ဘက် **Security** အပိုင်းအထိ scroll ဆင်းပါ။
+4. NexaPyaw အကြောင်း စာကြောင်းဘေးက **Open Anyway** ကို နှိပ်ပါ။
+5. Mac login **password** တောင်းရင် ထည့်ပါ (Touch ID လည်း ရနိုင်ပါတယ်)။
+   - ဒီ password က ကိုယ့် Mac ထဲကိုပဲ ထည့်တာပါ — NexaPyaw/Zeus ဆီ မရောက်ပါဘူး။ ဘယ်သူ့ကိုမှ မမျှပါနဲ့။
+6. နောက်ထပ် confirm box ပေါ်ရင် **Open** ကို နှိပ်ပါ။
+7. App ပွင့်သွားပြီး menu bar မှာ mic icon ပေါ်လာပါမယ်။ နောက်အကြိမ်တွေမှာ ပုံမှန်အတိုင်း ဖွင့်လို့ရပါပြီ။
+
+> တချို့ Mac တွေမှာ **Applications ထဲက NexaPyaw.app ကို right-click (သို့ Control-click) → Open → Open** လုပ်ရုံနဲ့လည်း ရပါတယ်။ အဲဒီနည်းနဲ့ မရရင် အပေါ်က **Open Anyway** နည်းကို သုံးပါ။
+>
+> **Open Anyway** မတွေ့ရင် app ကို တစ်ကြိမ် ဖွင့်ကြည့်ပြီး (warning တက်အောင်) Privacy & Security ကို ပြန်သွားပါ — အဲဒီအခါမှ button ပေါ်လာတတ်ပါတယ်။
+>
+> သတိ: **Open Anyway** ကို ဒီ official release page က download လုပ်ထားတဲ့ NexaPyaw အတွက်ပဲ နှိပ်ပါ။ မသိတဲ့နေရာက ရတဲ့ app တွေအတွက် မနှိပ်ပါနဲ့။
 
 **လိုအပ်ချက်:** Apple Silicon Mac (M1 နှင့်အထက်), macOS 14 နှင့်အထက်, internet connection။
 
@@ -23,10 +41,15 @@ Hotkey ဖိထားပြီး ပြော၊ လွှတ်လိုက�
 ပထမဆုံး dictation လုပ်တဲ့အခါ macOS က permission တောင်းပါမယ်:
 
 1. **Microphone** — Allow နှိပ်ပါ။
-2. **System & App Protection Override** — ဒါက NexaPyaw က စာကို တခြား app တွေထဲ paste လုပ်နိုင်ဖို့ပါ။
-   - macOS 27 မှာ ဒီ permission ကို "Accessibility" လို့ မခေါ်တော့ဘဲ **System & App Protection Override** လို့ ခေါ်ပါတယ်။
-   - System Settings → Privacy & Security → **System & App Protection Override** → NexaPyaw အတွက် **Override System Protections** ကို ရွေးပါ။
-   - ("Choose Apps" ရွေးရင် ရွေးထားတဲ့ app တွေမှာပဲ paste ရပါမယ် — အကုန်ရချင်ရင် Override System Protections ရွေးပါ။)
+2. **System & App Protection Override** (တချို့ macOS version တွေမှာ **Accessibility**) — ဒါက NexaPyaw က စာကို တခြား app တွေထဲ paste လုပ်နိုင်ဖို့ **မဖြစ်မနေ** လိုပါတယ်။ ဒါမပေးရင် dictation အပြည့်အစုံ မရပါဘူး။
+   1. **System Settings → Privacy & Security → System & App Protection Override** ကို ဖွင့်ပါ။
+      - macOS 27 မှာ ဒီ permission ကို "Accessibility" လို့ မခေါ်တော့ဘဲ **System & App Protection Override** လို့ ခေါ်ပါတယ်။ Accessibility စာရင်းထဲမှာ NexaPyaw မတွေ့ရင် ဒီနေရာကို ကြည့်ပါ။
+      - macOS version အဟောင်းတွေမှာတော့ **Privacy & Security → Accessibility** ထဲမှာ ရှိနိုင်ပါတယ်။
+   2. စာရင်းထဲမှာ **NexaPyaw** မရှိရင် **+ (အပေါင်း)** ကို နှိပ်ပြီး **Applications → NexaPyaw.app** ကို ရွေးထည့်ပါ။
+   3. NexaPyaw ကို ရွေးပြီး **Override System Protections** ကို choose လုပ်ပါ။
+      - ("Choose Apps" ရွေးရင် ရွေးထားတဲ့ app တွေမှာပဲ paste ရပါမယ် — app တိုင်းမှာ သုံးချင်ရင် **Override System Protections** ကိုပဲ ရွေးပါ။)
+   4. Confirm box တွေ ပေါ်လာရင် **OK / Allow** အကုန် နှိပ်ပေးပါ။ Password တောင်းရင် Mac login password ထည့်ပါ။
+   5. ပြီးရင် NexaPyaw ကို **quit လုပ်ပြီး ပြန်ဖွင့်ပါ** (menu bar mic icon → Quit → Applications ကနေ ပြန်ဖွင့်)။ ဒါမှ permission အသစ် သေချာ အလုပ်လုပ်ပါတယ်။
    - Permission မပေးရင် စာက clipboard ထဲ copy ဖြစ်သွားပြီး **⌘V** ကိုယ်တိုင် နှိပ်ရပါမယ်။
 
 > Version အသစ် update လုပ်တိုင်း Override permission ပြန်ပေးရနိုင်ပါတယ် (beta ကာလအတွင်း)။
@@ -97,6 +120,7 @@ Voice command တွေလည်း ရပါတယ်: "new line" / "စာက�
 3. Zeus ကို screenshot + ဘာလုပ်နေတုန်း ဖြစ်တာလဲ ဆိုတာ ပို့ပေးပါ။
 
 အဖြစ်များတဲ့ ပြဿနာတွေ:
+- **App ဖွင့်မရ / unknown developer** → အပိုင်း ၁ က **Open Anyway** အဆင့်တွေ လုပ်ပါ။
 - **စာ paste မဖြစ်** → Override permission ပေးထားလား စစ်ပါ (အပိုင်း ၂)၊ မရရင် ⌘V နှိပ်ပါ။
 - **Region error** → VPN ဖွင့်ပါ (အပိုင်း ၄)။
 - **Quota error** → တစ်နေ့ 300 request ကုန်သွားတာပါ၊ နောက်နေ့ ပြန်ရပါမယ်။
